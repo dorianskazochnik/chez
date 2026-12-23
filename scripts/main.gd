@@ -4,7 +4,7 @@ var room_pos = 0
 const speed = 300
 
 func _process(delta):
-	if !(room_pos == 0 or room_pos == -1 and %room.position.x <= -%room.size.x / 2 + 100 or room_pos == 1 and %room.position.x >= 40):
+	if !(room_pos == 0 or room_pos == -1 and %room.position.x <= -%room.size.x / 2 - (%room.size.x / 4 - 600) or room_pos == 1 and %room.position.x >= 0):
 		%room.position.x += room_pos * speed * delta
 
 

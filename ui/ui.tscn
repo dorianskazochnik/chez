@@ -440,31 +440,23 @@ script = ExtResource("14_3lbto")
 clip_contents = true
 custom_minimum_size = Vector2(1080, 960)
 layout_mode = 2
-color = Color(0.4745098, 0.13725491, 0.03529412, 1)
+color = Color(1, 1, 1, 0)
 
 [node name="room" type="TextureRect" parent="VBoxContainer/main/ColorRect"]
 unique_name_in_owner = true
 layout_mode = 0
-offset_left = 40.0
-offset_top = 40.0
-offset_right = 1896.0
-offset_bottom = 920.0
+offset_right = 2024.0
+offset_bottom = 960.0
 theme = ExtResource("15_bw7v0")
 texture = ExtResource("12_br2v7")
-expand_mode = 1
-
-[node name="ColorRect" type="ColorRect" parent="VBoxContainer/main/ColorRect"]
-layout_mode = 0
-offset_left = 1040.0
-offset_right = 1080.0
-offset_bottom = 960.0
-color = Color(0.4745098, 0.13725491, 0.03529412, 1)
+expand_mode = 2
 
 [node name="TextureRect2" type="TextureRect" parent="VBoxContainer/main/ColorRect"]
-custom_minimum_size = Vector2(1080, 960)
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = -51.0
+offset_top = -32.0
+offset_right = 1133.0
+offset_bottom = 1008.0
 texture = ExtResource("13_c44sx")
 expand_mode = 1
 
@@ -496,12 +488,6 @@ grow_horizontal = 0
 grow_vertical = 2
 theme = ExtResource("15_bw7v0")
 theme_type_variation = &"FlatButton"
-
-[node name="ColorRect2" type="ColorRect" parent="VBoxContainer/main/ColorRect"]
-layout_mode = 0
-offset_right = 40.0
-offset_bottom = 960.0
-color = Color(0.4745098, 0.13725491, 0.03529412, 1)
 
 [node name="bottom" type="Container" parent="VBoxContainer"]
 custom_minimum_size = Vector2(0, 480)

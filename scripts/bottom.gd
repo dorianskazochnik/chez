@@ -45,7 +45,7 @@ var pakost = {
 	3: "стянуть маску",
 	4: "дернуть за волосы",
 	5: "ущипнуть",
-	6: "маканчиз",
+	6: "сюрстреминг",
 }
 
 var places = {
@@ -176,16 +176,16 @@ func _on_mreply_2_pressed():
 func _on_mreply_3_pressed():
 	match selected:
 		1:
-			change_stat("happyness", 45)
-			change_stat("mind", 45)
-			change_stat("love", 45)
+			change_stat("happyness", 25)
+			change_stat("mind", 25)
+			change_stat("love", 25)
 		2:
-			change_stat("happyness", 40)
-			change_stat("health", 40)
-			change_stat("love", 40)
+			change_stat("happyness", 20)
+			change_stat("health", 20)
+			change_stat("love", 20)
 		3:
-			change_stat("hunger", -30)
-			change_stat("happyness", 30)
+			change_stat("hunger", -20)
+			change_stat("happyness", 20)
 		4:
 			change_stat("happyness", -20)
 			change_stat("mind", -20)
@@ -197,8 +197,8 @@ func _on_mreply_3_pressed():
 func _on_reply_0_pressed():
 	match selected:
 		1:
-			change_stat("happyness", 50)
-			change_stat("love", 50)
+			change_stat("happyness", 30)
+			change_stat("love", 30)
 			change_stat("mind", -10)
 			change_stat("health", -10)
 		2:
@@ -218,7 +218,7 @@ func _on_reply_0_pressed():
 func _on_reply_2_pressed():
 	match selected:
 		2:
-			change_stat("mind", 30)
+			change_stat("mind", 20)
 			change_stat("smell", 10)
 		4:
 			change_stat("health", -5)
@@ -234,9 +234,9 @@ func _on_reply_3_pressed():
 			change_stat("mind", 25)
 			change_stat("love", 25)
 		4:
-			change_stat("health", -50)
-			change_stat("mind", -50)
-			change_stat("hate", 60)
+			change_stat("health", -30)
+			change_stat("mind", -30)
+			change_stat("hate", 30)
 	update_stats()
 
 
