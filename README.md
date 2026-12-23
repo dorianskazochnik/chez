@@ -10,3 +10,7 @@ v0.1.0
   - movable bg
   - reset button
   - random filling words
+v0.1.1
+  - no big red rectangle
+  - changed subaction words
+  - stats + max 30%
