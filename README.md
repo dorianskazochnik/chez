@@ -2,7 +2,7 @@ game in working
 
 plans: do a tamagochi game with character
 
-contributers: me (dori) - coding, and my friend (defi) - art and directions
+contributers: me (dori) - coding, and my friend (defifefimm) - art and directions
 
 - to download versions, go to versions folder and then to the folder of latest version
 
