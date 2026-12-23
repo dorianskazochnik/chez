@@ -9,3 +9,4 @@ v0.1.0
   - reacting stats
   - movable bg
   - reset button
+  - random filling words
